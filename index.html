@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+      <h1>Delicious Bites</h1>
+      <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#" data-bs-toggle="modal" data-bs-target="#mdlorder"> Order </a></li>
+          <li><a href="#" data-bs-toggle="modal" data-bs-target="#mdlreservation"> Reservation</a></li>
+          <li><a href="#contact">Contact</a></li>
+      </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+      <h2>Welcome to Delicious Bites</h2>
+      <p>The best flavors you’ll ever taste</p>
+      <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">View Menu</button>
+  </section>
+
+  <section id="menu">
+  <h2 class="section-title">Our Menu</h2>
+
+  <!-- Category Buttons -->
+  <div class="category-buttons">
+      <button class="category-btn active" data-category="all">All</button>
+      <button class="category-btn" data-category="starters">Starters</button>
+      <button class="category-btn" data-category="main">Main Course</button>
+      <button class="category-btn" data-category="desserts">Desserts</button>
+      <button class="category-btn" data-category="drinks">Drinks</button>
+  </div>
+
+  <!-- Arrows -->
+  <button class="menu-arrow left">&#10094;</button>
+  <button class="menu-arrow right">&#10095;</button>
+
+  <!-- Menu Grid -->
+  <div class="menu-grid">
+
+      <!-- STARTERS -->
+      <div class="menu-item" data-category="starters">
+        <img src="Bruschetta.jpg" alt="Bruschetta">
+            <div class="menu-info">
+                <h3>Bruschetta</h3>
+                <p>Grilled bread with fresh tomatoes and basil.</p>
+
+                <div class="price-rating">
+                <span class="price">$6.00</span>
+                <span class="rating">★★★★☆ <small>(4.3)</small></span>
+                </div>
+            </div>
+        </div>
+
+      <div class="menu-item" data-category="starters">
+          <img src="Garlic-Bread.webp" alt="Garlic Bread">
+          <div class="menu-info">
+              <h3>Garlic Bread</h3>
+              <p>Freshly baked bread with garlic butter.</p>
+              <div class="price-rating">
+                <span class="price">$5.00</span>
+                <span class="rating">★★★★☆ <small>(4.1)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="Caesar-salad.jpg" alt="Caesar Salad">
+          <div class="menu-info">
+              <h3>Caesar Salad</h3>
+              <p>Crisp lettuce with parmesan and croutons.</p>
+              <div class="price-rating">
+                <span class="price">$8.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="Stuffed Mushrooms.jpg" alt="Stuffed Mushrooms">
+          <div class="menu-info">
+              <h3>Stuffed Mushrooms</h3>
+              <p>Mushrooms filled with cheese and herbs.</p>
+               <div class="price-rating">
+                <span class="price">$8.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="const menuGrid = document.querySelector('.menu-grid');.jpg" alt="Spring Rolls">
+          <div class="menu-info">
+              <h3>Spring Rolls</h3>
+              <p>Fresh vegetables wrapped in crispy pastry.</p>
+               <div class="price-rating">
+                <span class="price">$6.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="Mozzarella Sticks.jpg" alt="Mozzarella Sticks">
+          <div class="menu-info">
+              <h3>Mozzarella Sticks</h3>
+              <p>Golden fried cheese sticks with marinara sauce.</p>
+               <div class="price-rating">
+                <span class="price">$6.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="Onion.avif" alt="Onion Rings">
+          <div class="menu-info">
+              <h3>Onion Rings</h3>
+              <p>Crispy battered onion rings with dip.</p>
+               <div class="price-rating">
+                <span class="price">$5.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="Caprese Salad.jpg" alt="Caprese Salad">
+          <div class="menu-info">
+              <h3>Caprese Salad</h3>
+              <p>Tomatoes, mozzarella, and basil drizzled with balsamic.</p>
+              <div class="price-rating">
+                <span class="price">$7.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="Chicken Wings.jpg" alt="Chicken Wings">
+          <div class="menu-info">
+              <h3>Chicken Wings</h3>
+              <p>Spicy baked chicken wings with dip.</p>
+               <div class="price-rating">
+                <span class="price">$9.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="starters">
+          <img src="Nachos.jpg" alt="Nachos">
+          <div class="menu-info">
+              <h3>Nachos</h3>
+              <p>Crispy tortilla chips with cheese, salsa, and jalapenos.</p>
+               <div class="price-rating">
+                <span class="price">$8.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+
+      <!-- MAIN COURSE -->
+      <div class="menu-item" data-category="main">
+          <img src="Steak & Fries.jpg" alt="Steak & Fries">
+          <div class="menu-info">
+              <h3>Steak & Fries</h3>
+              <p>Juicy steak served with crispy fries.</p>
+               <div class="price-rating">
+                <span class="price">$22.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Pasta Carbonara.jpg" alt="Pasta Carbonara">
+          <div class="menu-info">
+              <h3>Pasta Carbonara</h3>
+              <p>Classic creamy pasta with bacon.</p>
+               <div class="price-rating">
+                <span class="price">$15.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Grilled Salmon.jpg" alt="Grilled Salmon">
+          <div class="menu-info">
+              <h3>Grilled Salmon</h3>
+              <p>Fresh salmon grilled to perfection with lemon butter.</p>
+               <div class="price-rating">
+                <span class="price">$20.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Chicken Alfredo.jpg" alt="Chicken Alfredo">
+          <div class="menu-info">
+              <h3>Chicken Alfredo</h3>
+              <p>Creamy Alfredo pasta with grilled chicken.</p>
+               <div class="price-rating">
+                <span class="price">$16.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Veggie Burger.jpg" alt="Veggie Burger">
+          <div class="menu-info">
+              <h3>Veggie Burger</h3>
+              <p>Healthy vegetarian burger with fresh veggies.</p>
+               <div class="price-rating">
+                <span class="price">$12.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Lobster Tail.jpg" alt="Lobster Tail">
+          <div class="menu-info">
+              <h3>Lobster Tail</h3>
+              <p>Succulent lobster tail served with butter sauce.</p>
+               <div class="price-rating">
+                <span class="price">$28.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Ribeye Steak.jpg" alt="Ribeye Steak">
+          <div class="menu-info">
+              <h3>Ribeye Steak</h3>
+              <p>Premium ribeye grilled to your liking.</p>
+               <div class="price-rating">
+                <span class="price">$25.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Shrimp Scampi.jpg" alt="Shrimp Scampi">
+          <div class="menu-info">
+              <h3>Shrimp Scampi</h3>
+              <p>Sautéed shrimp in garlic butter sauce with pasta.</p>
+              <div class="price-rating">
+                <span class="price">$18.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="BBQ Ribs.jpg" alt="BBQ Ribs">
+          <div class="menu-info">
+              <h3>BBQ Ribs</h3>
+              <p>Slow-cooked ribs glazed with BBQ sauce.</p>
+               <div class="price-rating">
+                <span class="price">$24.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="main">
+          <img src="Chicken Parmesan.jpg" alt="Chicken Parmesan">
+          <div class="menu-info">
+              <h3>Chicken Parmesan</h3>
+              <p>Breaded chicken with marinara sauce and cheese.</p>
+               <div class="price-rating">
+                <span class="price">$17.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-item" data-category="desserts">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate Cake">
+          <div class="menu-info">
+              <h3>Chocolate Cake</h3>
+              <p>Rich and moist chocolate cake.</p>
+              <div class="price-rating">
+                <span class="price">$7.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Cheesecake.jpg" alt="Cheesecake">
+          <div class="menu-info">
+              <h3>Cheesecake</h3>
+              <p>Creamy cheesecake with strawberry topping.</p>
+               <div class="price-rating">
+                <span class="price">$8.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Ice Cream Sundae.jpg" alt="Ice Cream Sundae">
+          <div class="menu-info">
+              <h3>Ice Cream Sundae</h3>
+              <p>Vanilla ice cream with chocolate syrup and nuts.</p>
+              <div class="price-rating">
+                <span class="price">$6.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Brownie.jpg" alt="Brownie">
+          <div class="menu-info">
+              <h3>Brownie</h3>
+              <p>Fudgy chocolate brownie with walnuts.</p>
+               <div class="price-rating">
+                <span class="price">$5.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Tiramisu.jpg" alt="Tiramisu">
+          <div class="menu-info">
+              <h3>Tiramisu</h3>
+              <p>Classic Italian dessert with coffee and mascarpone.</p>
+               <div class="price-rating">
+                <span class="price">$8.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Macarons.jpg" alt="Macarons">
+          <div class="menu-info">
+              <h3>Macarons</h3>
+              <p>Colorful almond-flavored French cookies.</p>
+               <div class="price-rating">
+                <span class="price">$6.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Fruit Tart.jpg" alt="Fruit Tart">
+          <div class="menu-info">
+              <h3>Fruit Tart</h3>
+              <p>Fresh seasonal fruits on creamy custard tart.</p>
+               <div class="price-rating">
+                <span class="price">$7.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Panna Cotta.webp" alt="Panna Cotta">
+          <div class="menu-info">
+              <h3>Panna Cotta</h3>
+              <p>Silky Italian dessert with berry coulis.</p>
+               <div class="price-rating">
+                <span class="price">$7.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Cupcakes.jpg" alt="Cupcakes">
+          <div class="menu-info">
+              <h3>Cupcakes</h3>
+              <p>Assorted flavored mini cakes with frosting.</p>
+               <div class="price-rating">
+                <span class="price">$5.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="desserts">
+          <img src="Creme Brulee.jpg" alt="Creme Brulee">
+          <div class="menu-info">
+              <h3>Creme Brulee</h3>
+              <p>Classic French custard with caramelized top.</p>
+               <div class="price-rating">
+                <span class="price">$8.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-item" data-category="drinks">
+          <img src="Lemonade.jpg" alt="Lemonade">
+          <div class="menu-info">
+              <h3>Lemonade</h3>
+              <p>Refreshing homemade lemonade.</p>
+               <div class="price-rating">
+                <span class="price">$3.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Iced Coffee.jpg" alt="Iced Coffee">
+          <div class="menu-info">
+              <h3>Iced Coffee</h3>
+              <p>Cold brewed coffee with ice and milk.</p>
+               <div class="price-rating">
+                <span class="price">$4.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Mojito.jpg" alt="Mojito">
+          <div class="menu-info">
+              <h3>Mojito</h3>
+              <p>Mint, lime, and soda cocktail.</p>
+              <div class="price-rating">
+                <span class="price">$6.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Smoothie.jpg" alt="Smoothie">
+          <div class="menu-info">
+              <h3>Smoothie</h3>
+              <p>Mixed fruit smoothie with yogurt.</p>
+               <div class="price-rating">
+                <span class="price">$5.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Orange Juice.jpg" alt="Orange Juice">
+          <div class="menu-info">
+              <h3>Orange Juice</h3>
+              <p>Freshly squeezed orange juice.</p>
+               <div class="price-rating">
+                <span class="price">$4.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Iced Tea.jpg" alt="Iced Tea">
+          <div class="menu-info">
+              <h3>Iced Tea</h3>
+              <p>Chilled black tea with lemon.</p>
+              <div class="price-rating">
+                <span class="price">$3.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Cappuccino.jpg" alt="Cappuccino">
+          <div class="menu-info">
+              <h3>Cappuccino</h3>
+              <p>Espresso with steamed milk and foam.</p>
+               <div class="price-rating">
+                <span class="price">$4.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Hot Chocolate.jpg" alt="Hot Chocolate">
+          <div class="menu-info">
+              <h3>Hot Chocolate</h3>
+              <p>Rich chocolate drink with whipped cream.</p>
+               <div class="price-rating">
+                <span class="price">$4.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Latte.jpg" alt="Latte">
+          <div class="menu-info">
+              <h3>Latte</h3>
+              <p>Espresso with steamed milk and light foam.</p>
+               <div class="price-rating">
+                <span class="price">$4.50</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+      <div class="menu-item" data-category="drinks">
+          <img src="Smoothie Bowl.jpg" alt="Smoothie Bowl">
+          <div class="menu-info">
+              <h3>Smoothie Bowl</h3>
+              <p>Thick smoothie served in a bowl with toppings.</p>
+               <div class="price-rating">
+                <span class="price">$6.00</span>
+                <span class="rating">★★★☆☆ <small>(3.3)</small></span>
+              </div>
+          </div>
+      </div>
+
+  </div>
+</section>
+
+
+
+  <!-- Contact Section -->
+<section id="contact">
+  <h2 class="section-title">Get in Touch</h2>
+
+  <div class="contact-container">
+    
+    <div class="contact-card">
+      <span class="icon">📧</span>
+      <h4>Email</h4>
+      <a href="mailto:info@deliciousbites.com">info@deliciousbites.com</a>
+    </div>
+
+    <div class="contact-card">
+      <span class="icon">📞</span>
+      <h4>Phone</h4>
+      <a href="tel:+1234567890">+1 234 567 890</a>
+    </div>
+
+    <div class="contact-card">
+      <span class="icon">📍</span>
+      <h4>Address</h4>
+      <p>123 Food Street, Flavor Town</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Order Modal -->
+<div class="modal fade" id="mdlorder" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="mdlorderLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="mdlorderLabel">Place Your Order</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+63 9XX XXX XXXX" required>
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <label class="form-label">Select Dish</label>
+              <select class="form-select" required>
+                <option selected disabled>Choose a dish</option>
+                <option>Bruschetta</option>
+                <option>Pasta Carbonara</option>
+                <option>Steak & Fries</option>
+                <option>Cheesecake</option>
+              </select>
+            </div>
+
+            <div class="col-md-3">
+              <label class="form-label">Quantity</label>
+              <input type="number" class="form-control" min="1" value="1">
+            </div>
+
+            <div class="col-md-3">
+              <label class="form-label">Order Type</label>
+              <select class="form-select">
+                <option>Dine-in</option>
+                <option>Take-out</option>
+                <option>Delivery</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Delivery Address</label>
+            <textarea class="form-control" rows="2" placeholder="Enter delivery address (if applicable)"></textarea>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Special Instructions</label>
+            <textarea class="form-control" rows="2" placeholder="e.g. Less salt, no onions"></textarea>
+          </div>
+
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="submit" class="btn btn-primary">Place Order</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Reservation Modal -->
+<div class="modal fade" id="mdlreservation" data-bs-backdrop="static" data-bs-keyboard="false"
+     tabindex="-1" aria-labelledby="mdlreservationLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="mdlreservationLabel">Reserve a Table</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+63 9XX XXX XXXX" required>
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <label class="form-label">Reservation Date</label>
+              <input type="date" class="form-control" required>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Time</label>
+              <input type="time" class="form-control" required>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Number of Guests</label>
+              <select class="form-select">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5+</option>
+              </select>
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <label class="form-label">Table Preference</label>
+              <select class="form-select">
+                <option>No preference</option>
+                <option>Indoor</option>
+                <option>Outdoor</option>
+                <option>Private</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Occasion (Optional)</label>
+              <input type="text" class="form-control" placeholder="Birthday, Anniversary">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Special Requests</label>
+            <textarea class="form-control" rows="2"
+              placeholder="High chair, wheelchair access, special seating"></textarea>
+          </div>
+
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer>
+      &copy; 2025 Delicious Bites. All rights reserved.
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
